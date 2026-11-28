@@ -1,9 +1,0 @@
-{
-  "name": "kafka-lab",
-  "image": "mcr.microsoft.com/devcontainers/dotnet:1-10.0",
-  "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
-  },
-  "forwardPorts": [8080],
-  "postStartCommand": "docker compose up -d"
-}
